@@ -1,6 +1,6 @@
 # Scripts
 
-Utility scripts for RecipeShare monorepo.
+Utility scripts for MiniRecipe monorepo.
 
 ## Available Scripts
 

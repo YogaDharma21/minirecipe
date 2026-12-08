@@ -1,7 +1,7 @@
 {
-    "name": "laravel/laravel",
+    "name": "yogadharma21/minirecipe-backend",
     "type": "project",
-    "description": "The skeleton application for the Laravel framework.",
+    "description": "MiniRecipe Laravel API backend with Filament admin panel.",
     "keywords": [
         "laravel",
         "framework"

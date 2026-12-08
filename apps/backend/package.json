@@ -1,4 +1,5 @@
 {
+    "name": "minirecipe-backend",
     "private": true,
     "type": "module",
     "scripts": {
