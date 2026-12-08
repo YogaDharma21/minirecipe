@@ -1,8 +1,8 @@
-# RecipeShare Install Script (PowerShell)
+# MiniRecipe Install Script (PowerShell)
 # Usage: .\scripts\install.ps1
 
 Write-Host "==========================================" -ForegroundColor Cyan
-Write-Host "RecipeShare - Installing Dependencies" -ForegroundColor Cyan
+Write-Host "MiniRecipe - Installing Dependencies" -ForegroundColor Cyan
 Write-Host "==========================================" -ForegroundColor Cyan
 
 # Install Backend Dependencies

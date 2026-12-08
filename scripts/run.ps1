@@ -1,8 +1,8 @@
-# RecipeShare Run Script (PowerShell)
+# MiniRecipe Run Script (PowerShell)
 # Usage: .\scripts\run.ps1
 
 Write-Host "==========================================" -ForegroundColor Cyan
-Write-Host "RecipeShare - Starting Applications" -ForegroundColor Cyan
+Write-Host "MiniRecipe - Starting Applications" -ForegroundColor Cyan
 Write-Host "==========================================" -ForegroundColor Cyan
 
 # Check if dependencies are installed
@@ -55,7 +55,7 @@ Set-Location -Path "..\.."
 
 Write-Host ""
 Write-Host "==========================================" -ForegroundColor Cyan
-Write-Host "RecipeShare is running!" -ForegroundColor Green
+Write-Host "MiniRecipe is running!" -ForegroundColor Green
 Write-Host "==========================================" -ForegroundColor Cyan
 Write-Host "Backend:  http://localhost:8000" -ForegroundColor White
 Write-Host "Frontend: http://localhost:5173" -ForegroundColor White

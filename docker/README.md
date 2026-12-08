@@ -1,14 +1,14 @@
 # Docker Configuration
 
-Docker configuration for RecipeShare monorepo.
+Docker configuration for MiniRecipe monorepo.
 
 ## Services
 
 | Service | Container | Port | Description |
 |---------|-----------|------|-------------|
-| MySQL | recipeshare-mysql | 3306 | Database |
-| Backend | recipeshare-backend | 8000 | Laravel API |
-| Frontend | recipeshare-web | 5173 | React dev server |
+| MySQL | minirecipe-mysql | 3306 | Database |
+| Backend | minirecipe-backend | 8000 | Laravel API |
+| Frontend | minirecipe-web | 5173 | React dev server |
 
 ## Usage
 

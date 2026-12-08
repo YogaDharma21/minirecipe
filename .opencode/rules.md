@@ -1,8 +1,8 @@
-# Opencode Rules for RecipeShare
+# Opencode Rules for MiniRecipe
 
 ## Project Overview
 
-RecipeShare is a **polyglot monorepo** containing:
+MiniRecipe is a **polyglot monorepo** containing:
 - **Backend**: Laravel 11 API with Filament admin panel (PHP)
 - **Frontend**: React 18 with TypeScript and Vite (JavaScript/TypeScript)
 
