@@ -1,12 +1,12 @@
 #!/bin/bash
 
-# RecipeShare Run Script
+# MiniRecipe Run Script
 # Usage: ./scripts/run.sh
 
 set -e
 
 echo "=========================================="
-echo "RecipeShare - Starting Applications"
+echo "MiniRecipe - Starting Applications"
 echo "=========================================="
 
 # Check if dependencies are installed
@@ -38,7 +38,7 @@ FRONTEND_PID=$!
 
 echo ""
 echo "=========================================="
-echo "RecipeShare is running!"
+echo "MiniRecipe is running!"
 echo "=========================================="
 echo "Backend:  http://localhost:8000"
 echo "Frontend: http://localhost:5173"

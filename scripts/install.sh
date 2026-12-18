@@ -1,12 +1,12 @@
 #!/bin/bash
 
-# RecipeShare Install Script
+# MiniRecipe Install Script
 # Usage: ./scripts/install.sh
 
 set -e
 
 echo "=========================================="
-echo "RecipeShare - Installing Dependencies"
+echo "MiniRecipe - Installing Dependencies"
 echo "=========================================="
 
 # Install Backend Dependencies

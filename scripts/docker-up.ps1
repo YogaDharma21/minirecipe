@@ -1,8 +1,8 @@
-# RecipeShare Docker Up Script (PowerShell)
+# MiniRecipe Docker Up Script (PowerShell)
 # Usage: .\scripts\docker-up.ps1
 
 Write-Host "==========================================" -ForegroundColor Cyan
-Write-Host "RecipeShare - Starting Docker Services" -ForegroundColor Cyan
+Write-Host "MiniRecipe - Starting Docker Services" -ForegroundColor Cyan
 Write-Host "==========================================" -ForegroundColor Cyan
 
 # Check if docker is running

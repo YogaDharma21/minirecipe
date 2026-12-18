@@ -1,15 +1,15 @@
-# RecipeShare
+# MiniRecipe
 
 A **polyglot monorepo** for a recipe sharing platform with Laravel backend and React frontend.
 
 ## Project Overview
 
-RecipeShare is a web application that allows users to browse, search, and download recipes. It features a Laravel API backend with Filament admin panel and a React TypeScript frontend.
+MiniRecipe is a web application that allows users to browse, search, and download recipes. It features a Laravel API backend with Filament admin panel and a React TypeScript frontend.
 
 ### Architecture
 
 ```
-recipeshare/
+minirecipe/
 ├── apps/
 │   ├── backend/          # Laravel 11 API + Filament admin
 │   └── web/              # React 18 + TypeScript + Vite
@@ -49,8 +49,8 @@ recipeshare/
 #### 1. Clone and Navigate
 
 ```bash
-git clone https://github.com/YogaDharma21/recipeshare.git
-cd recipeshare
+git clone https://github.com/YogaDharma21/minirecipe.git
+cd minirecipe
 ```
 
 #### 2. Install Dependencies
@@ -196,7 +196,7 @@ Copy from `.env.example` and configure:
 DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
 DB_PORT=3306
-DB_DATABASE=recipeshare
+DB_DATABASE=minirecipe
 DB_USERNAME=root
 DB_PASSWORD=
 

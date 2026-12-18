@@ -1,10 +1,10 @@
 #!/bin/bash
 
-# RecipeShare Docker Up Script
+# MiniRecipe Docker Up Script
 # Usage: ./scripts/docker-up.sh
 
 echo "=========================================="
-echo "RecipeShare - Starting Docker Services"
+echo "MiniRecipe - Starting Docker Services"
 echo "=========================================="
 
 # Check if docker is running
